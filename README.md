@@ -2,7 +2,7 @@
 
 <a href="./assets/typing-light.svg#gh-light-mode-only"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/typing-light-still.svg?v=2"><img src="./assets/typing-light.svg?v=2" width="100%" alt="I&#x27;m a developer from Türkiye. I build web apps, mobile apps and games."></picture></a><a href="./assets/typing-dark.svg#gh-dark-mode-only"><picture><source media="(prefers-reduced-motion: reduce)" srcset="./assets/typing-dark-still.svg?v=2"><img src="./assets/typing-dark.svg?v=2" width="100%" alt="I&#x27;m a developer from Türkiye. I build web apps, mobile apps and games."></picture></a>
 
-<p align="center"><a href="https://www.linkedin.com/in/%C3%B6mer-k%C3%BC%C3%A7%C3%BCk/"><b>LinkedIn</b></a> &nbsp; · &nbsp; <a href="mailto:omerkucuk67@gmail.com"><b>Email</b></a> &nbsp; · &nbsp; <a href="https://www.hackerrank.com/omer616741"><b>HackerRank</b></a></p>
+<p align="center"><a href="https://www.linkedin.com/in/omer-kucuk/"><b>LinkedIn</b></a> &nbsp; · &nbsp; <a href="mailto:omerkucuk67@gmail.com"><b>Email</b></a> &nbsp; · &nbsp; <a href="https://www.hackerrank.com/omer616741"><b>HackerRank</b></a></p>
 
 ## Selected projects
 
