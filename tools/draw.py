@@ -24,31 +24,33 @@ def box(x,y,w,h,c,r=0,stroke="none"):
 def typing(theme,still=False):
     bg,fg,muted,accent,*_=style(theme)
     sentences=["I'm a developer from Türkiye.", "I build web apps, mobile apps and games."]
-    out=start(960,64,' '.join(sentences))
+    out=start(960,68,' '.join(sentences))
+    # The backdrop also protects contrast in Markdown readers without theme support.
+    out.append(box(0,0,960,68,"#ffffff" if theme=="light" else "#0d1117",10))
     out.append('<g font-family="Consolas,Liberation Mono,monospace">')
     for i,s in enumerate(sentences[:1] if still else sentences):
-        width=len(s)*14.5
+        width=len(s)*17.5
         x=(960-width)/2
         if still:
-            out.append(text(480,41,s,25,fg,600,"middle"))
+            out.append(text(480,44,s,29,fg,700,"middle"))
             break
         start_at=i*.5
         times=[0]
         values=[0]
         for j in range(1,len(s)+1):
             times.append(round(start_at+.21*j/len(s),6))
-            values.append(j*14.5+1)
+            values.append(j*17.5+1)
         for j in range(1,len(s)+1):
             times.append(round(start_at+.435+.055*j/len(s),6))
-            values.append((len(s)-j)*14.5)
+            values.append((len(s)-j)*17.5)
         times.append(1)
         values.append(0)
         coords=[x+v for v in values]
         anim='dur="11s" calcMode="discrete" keyTimes="'+';'.join(str(v) for v in times)+'" repeatCount="indefinite"'
         out.append(f'<clipPath id="reveal{i}"><rect x="{x-1}" y="0" width="{width+3 if not i else 0}" height="64"><animate attributeName="width" values="'+
                    ';'.join(str(v) for v in values)+f'" {anim}/></rect></clipPath>')
-        out.append(text(x,41,s,24,fg,600,"start",f'textLength="{width}" lengthAdjust="spacingAndGlyphs" clip-path="url(#reveal{i})"'))
-        out.append(f'<rect x="{x+width+3}" y="18" width="4" height="30" fill="{accent}" opacity="0"><animate attributeName="x" values="'+
+        out.append(text(x,44,s,29,fg,700,"start",f'textLength="{width}" lengthAdjust="spacingAndGlyphs" clip-path="url(#reveal{i})"'))
+        out.append(f'<rect x="{x+width+3}" y="17" width="4" height="34" fill="{accent}" opacity="0"><animate attributeName="x" values="'+
                    ';'.join(str(v+3) for v in coords)+f'" {anim}/><animate attributeName="opacity" values="'+
                    ('1;1;0;0' if not i else '0;0;1;1')+'" keyTimes="0;0.499;0.5;1" calcMode="discrete" dur="11s" repeatCount="indefinite"/></rect>')
     return ''.join(out)+'</g></svg>'

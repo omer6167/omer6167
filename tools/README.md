@@ -12,7 +12,7 @@ Bu paket `omer6167/omer6167` deposundaki mevcut dosyaların üzerine eklenmek i�
 
 İstanbul saatine göre 07.00–17.00 gündüz, 17.00–20.00 gün batımı, diğer saatler gece olarak ayarlandı. Bunlar sabit aralıklardır. Çalışma planı 07.07, 13.07, 17.07, 20.07 ve 23.07. GitHub’ın iş sırası ve görsel önbelleği geçişleri geciktirebilir. [GitHub zamanlama belgeleri](https://docs.github.com/en/actions/reference/workflows-and-actions/events-that-trigger-workflows#schedule)
 
-README açık ve koyu görselleri `prefers-color-scheme` ile seçer. Azaltılmış hareket tercihi için kapak, yazı ve rotanın sabit sürümleri vardır. Önizlemedeki elle seçim düğmeleri yalnızca yerel HTML dosyasında bulunur.
+README açık ve koyu görseller için GitHub'ın `#gh-light-mode-only` ve `#gh-dark-mode-only` bağlantılarını kullanır. Böylece tek tema seçildiğinde tarayıcı ayarıyla çakışma önlenir. Azaltılmış hareket tercihi için kapak, yazı ve rotanın sabit sürümleri vardır. Önizlemedeki elle seçim düğmeleri yalnızca yerel HTML dosyasında bulunur.
 
 ## Veriler
 
