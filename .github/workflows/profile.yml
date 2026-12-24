@@ -1,0 +1,51 @@
+name: Istanbul and activity
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    # 07:07, 13:07, 17:07, 20:07, 23:07 in Istanbul (UTC+3)
+    - cron: '7 4,10,14,17,20 * * *'
+permissions:
+  contents: write
+concurrency:
+  group: profile-live
+  cancel-in-progress: false
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Open the dedicated artwork branch
+        shell: bash
+        run: |
+          if git ls-remote --exit-code --heads origin refs/heads/profile-live; then
+            git fetch --depth=1 origin refs/heads/profile-live
+            git worktree add --detach live FETCH_HEAD
+          else
+            git worktree add --orphan -b profile-live live
+          fi
+      - name: Render both themes
+        id: draw
+        continue-on-error: true
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python3 tools/render.py live
+      - name: Publish changed artwork only
+        working-directory: live
+        shell: bash
+        run: |
+          for theme in light dark; do
+            for image in "istanbul-$theme.gif" "istanbul-$theme.png" "ride-$theme.svg" "ride-$theme-still.svg" "stats-$theme.svg" "stats-$theme-small.svg"; do
+              test -s "$image"
+              git add -- "$image"
+            done
+          done
+          if ! git diff --cached --quiet; then
+            git -c user.name='github-actions[bot]' -c user.email='41898282+github-actions[bot]@users.noreply.github.com' commit -m 'Refresh Istanbul and public profile artwork'
+            git push origin HEAD:refs/heads/profile-live
+          fi
+      - name: Flag stale data
+        if: steps.draw.outcome == 'failure'
+        run: exit 1
