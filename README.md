@@ -10,7 +10,9 @@
 
 <p align="center"><a href="https://omer6167.itch.io/pedal-rotasi#gh-light-mode-only"><img src="./assets/projects/ride-light.png" width="49%" alt="PedalRotası · Unity cycling game"></a><a href="https://omer6167.itch.io/pedal-rotasi#gh-dark-mode-only"><img src="./assets/projects/ride-dark.png" width="49%" alt="PedalRotası · Unity cycling game"></a> <a href="https://omer6167.itch.io/bozkirdan-cihana#gh-light-mode-only"><img src="./assets/projects/steppe-light.png" width="49%" alt="Bozkırdan Cihana · Flutter and Flame strategy game"></a><a href="https://omer6167.itch.io/bozkirdan-cihana#gh-dark-mode-only"><img src="./assets/projects/steppe-dark.png" width="49%" alt="Bozkırdan Cihana · Flutter and Flame strategy game"></a></p>
 
-<p align="center"><a href="https://play.google.com/store/apps/details?id=com.omerkucuk.tesbihat&amp;hl=tr&amp;gl=TR">Mihre · Google Play</a> &nbsp; | &nbsp; <a href="https://recap-car-rental.onrender.com/">ReCap · Live demo</a> &nbsp; | &nbsp; <a href="https://omer6167.itch.io/pedal-rotasi">PedalRotası · itch.io</a> &nbsp; | &nbsp; <a href="https://omer6167.itch.io/bozkirdan-cihana">Bozkırdan Cihana · itch.io</a></p>
+<p align="center"><a href="https://omer6167.itch.io/neseli-patika#gh-light-mode-only"><img src="./assets/projects/neseli-patika-light.png" width="99%" alt="Neşeli Patika · Cozy farming sim for Windows · Download on itch.io"></a><a href="https://omer6167.itch.io/neseli-patika#gh-dark-mode-only"><img src="./assets/projects/neseli-patika-dark.png" width="99%" alt="Neşeli Patika · Cozy farming sim for Windows · Download on itch.io"></a></p>
+
+<p align="center"><a href="https://play.google.com/store/apps/details?id=com.omerkucuk.tesbihat&amp;hl=tr&amp;gl=TR">Mihre · Google Play</a> &nbsp;|&nbsp; <a href="https://recap-car-rental.onrender.com/">ReCap · Live demo</a> &nbsp;|&nbsp; <a href="https://omer6167.itch.io/pedal-rotasi">PedalRotası · itch.io</a> &nbsp;|&nbsp; <a href="https://omer6167.itch.io/bozkirdan-cihana">Bozkırdan Cihana · itch.io</a> &nbsp;|&nbsp; <a href="https://omer6167.itch.io/neseli-patika">Neşeli Patika · itch.io</a></p>
 
 ## GitHub activity
 
