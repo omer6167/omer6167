@@ -2,7 +2,7 @@
 
 # Mihre
 
-<img align="right" width="40%" src="./assets/projects/mihre-dark.png?v=3" alt="33 golden prayer beads with a crescent and star hanging from the imame">
+<img align="right" width="40%" src="./assets/projects/mihre-dark.png?v=4" alt="33 golden prayer beads with a crescent and star hanging from the imame">
 
 Mihre is an Android companion for daily prayer and dhikr. You can use the main features without creating an account.
 
