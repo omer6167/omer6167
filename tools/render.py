@@ -25,9 +25,11 @@ def save_svg(path, content):
 
 def render(target, hour, seed=False):
     target.mkdir(parents=True, exist_ok=True)
+    period = scene(hour)
+    # Both PNG URLs show the same portrait. Keep the legacy GIFs for existing links.
     for theme in THEMES:
-        for ext in ("gif","png"):
-            shutil.copyfile(ROOT/"assets"/"sky"/f"{scene(hour)}-{theme}.{ext}",target/f"istanbul-{theme}.{ext}")
+        shutil.copyfile(ROOT/"assets"/f"istanbul-{period}.png", target/f"istanbul-{theme}.png")
+        shutil.copyfile(ROOT/"assets"/"sky"/f"{period}-{theme}.gif", target/f"istanbul-{theme}.gif")
         if seed:
             for still in (False,True):
                 suffix="-still" if still else ""
